@@ -2,13 +2,12 @@
 This section describes how to set it up.
 
 1. [Install plugin](#Install plugin)
-2. [Edit Config.yml](#Edit Config.yml)
 
 ## Install plugin
-1.Download the latest version of the plugin [here](https://github.com/nova-27/ServerManager/releases).
-2.Put the downloaded "ServerManager.jar" in the **BungeeCord "plugins" folder**.
-3.When you start BungeeCord, a new folder is created in "plugins" and "config.yml" is created in it.
-4.**You get an error, but don't worry,** stop the BungeeCord server.
+1. Download the latest version of the plugin [here](https://github.com/nova-27/ServerManager/releases).
+2. Put the downloaded "ServerManager.jar" in the **BungeeCord "plugins" folder**.
+3. When you start BungeeCord, a new folder is created in "plugins" and "config.yml" is created in it.
+4. **You get an error, but don't worry,** stop the BungeeCord server.
 
 ## Edit Config.yml
 1.Open "plugins\ServerManagerForBungeeCord\config.yml".

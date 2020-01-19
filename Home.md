@@ -11,7 +11,7 @@ This section describes how to set it up.
 4. **You get an error, but don't worry,** stop the BungeeCord server.
 
 ## Edit config
-1.Open "plugins\ServerManagerForBungeeCord\config.yml".
+1. Open "plugins\ServerManagerForBungeeCord\config.yml".
 ```yaml
 # DiscordBotに関する設定
 # Discord bot settings

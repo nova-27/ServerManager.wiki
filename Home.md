@@ -1,20 +1,12 @@
 # How to setup
 This section describes how to set it up.
 
-1. [Introduction](#creating-the-jda-object)
-2. [Sharding](#sharding-a-bot)
-3. [Entity Lifetimes](#entity-lifetimes)
-4. [Download](#download)
-5. [Documentation](#documentation)
-6. [Support](#getting-help)
-7. [Extensions And Plugins](#third-party-recommendations)
-8. [Contributing](#contributing-to-jda)
-9. [Dependencies](#dependencies)
-10. [Other Libraries](#related-projects)
+1. [Install plugin](#Install plugin)
+2. [Edit Config.yml](#Edit Config.yml)
 
 ## Install plugin
 1.Download the latest version of the plugin [here](https://github.com/nova-27/ServerManager/releases).
-2.Put the downloaded "ServerManager.jar" in the **BungeeCord "plugins" folder**.<br>
+2.Put the downloaded "ServerManager.jar" in the **BungeeCord "plugins" folder**.
 3.When you start BungeeCord, a new folder is created in "plugins" and "config.yml" is created in it.
 4.**You get an error, but don't worry,** stop the BungeeCord server.
 

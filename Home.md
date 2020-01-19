@@ -2,7 +2,7 @@
 This section describes how to set it up.
 
 1. [Install plugin](#Install-plugin)
-2. [Edit Config.yml](#Edit-Config.yml)
+2. [Edit config](#Edit-config)
 
 ## Install plugin
 1. Download the latest version of the plugin [here](https://github.com/nova-27/ServerManager/releases).
@@ -10,7 +10,7 @@ This section describes how to set it up.
 3. When you start BungeeCord, a new folder is created in "plugins" and "config.yml" is created in it.
 4. **You get an error, but don't worry,** stop the BungeeCord server.
 
-## Edit Config.yml
+## Edit config
 1.Open "plugins\ServerManagerForBungeeCord\config.yml".
 ```yaml
 # DiscordBotに関する設定

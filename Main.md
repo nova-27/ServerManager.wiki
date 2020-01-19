@@ -107,3 +107,5 @@ Enter the format in which you want to transfer Discord messages to Minecraft.
 ### CloseTime
 Enter the number of minutes after which a server managed by BungeeCord will close when no one is present.  
 This does not close BungeeCord itself.
+
+_I'm editing..._

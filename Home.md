@@ -1,7 +1,8 @@
 # How to setup
 This section describes how to set it up.
 
-1. [Install plugin](#Install plugin)
+1. [Install plugin](#Install-plugin)
+2. [Edit Config.yml](#Edit-Config.yml)
 
 ## Install plugin
 1. Download the latest version of the plugin [here](https://github.com/nova-27/ServerManager/releases).

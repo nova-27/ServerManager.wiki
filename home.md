@@ -109,4 +109,4 @@ Enter the number of minutes after which a server managed by BungeeCord will clos
 This does not close BungeeCord itself.
 ### Server_List
 Enter a list of servers that exist in the "Server:" section.  
-You should include all servers that exist in the "bungeecord/config.yml"
+You should include all servers present in "bungeecord/config.yml"

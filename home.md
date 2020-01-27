@@ -108,5 +108,5 @@ Enter the format in which you want to transfer Discord messages to Minecraft.
 Enter the number of minutes after which a server managed by BungeeCord will close when no one is present.  
 This does not close BungeeCord itself.
 ### Server_List
-Enter a list of servers that exist in the "Server:" section.
+Enter a list of servers that exist in the "Server:" section.  
 You should include all servers that exist in the "bungeecord/config.yml"

@@ -81,7 +81,7 @@ Right-click on a channel.
 Select "Copy ID".  
 ![copy_channelid](image/copy_channelid.png)
 ### PlayingGame
-Enter bot custom status.  
+Enter the bot custom status.  
 ![playingGame](image/playing_game.png)
 ### Admin
 Enter the ID of the user who can use the Admin command in Discord.
@@ -107,5 +107,6 @@ Enter the format in which you want to transfer Discord messages to Minecraft.
 ### CloseTime
 Enter the number of minutes after which a server managed by BungeeCord will close when no one is present.  
 This does not close BungeeCord itself.
-
-_I'm editing..._
+### Server_List
+Enter a list of servers that exist in the "Server:" section.
+You should include all servers that exist in the "bungeecord/config.yml"

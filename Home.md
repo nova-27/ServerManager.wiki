@@ -1,3 +1,7 @@
+# Attention!!
+This wiki is editing now.
+Please read the Japanese wiki instead.
+
 # How to setup
 This section describes how to set it up.
 

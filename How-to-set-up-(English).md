@@ -3,7 +3,6 @@
 
 1. [Install Plugin](#Install-Plugin)
 2. [Edit config](#Edit-config)
-3. [Test Server](#Test-Server)
 
 ## Install plugin
 1. Download the latest version of the plugin on the release page (https://github.com/nova-27/ServerManager/releases)).

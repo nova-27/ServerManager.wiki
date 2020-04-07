@@ -1,5 +1,5 @@
 # Attention!!
-**This wiki is editing now.  **
+**This wiki is editing now.**  
 **Please read the [Japanese wiki](https://github.com/nova-27/ServerManager/wiki/%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%E3%81%AE%E4%BB%95%E6%96%B9%EF%BC%88Japanese%EF%BC%89) instead.**
 
 # How to setup

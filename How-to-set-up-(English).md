@@ -145,10 +145,10 @@ Server:
     Use_Remote_Console: true #Whether to use the discord console function
     Console_ChannelId: [Console channel ID (It is allow when "Use_Remote_Console" is true])
     advanced:
-      LogDeleteRegex: \ [[0-9] +: [0-9] +: [0-9] +. + \]: \ S +
-      LogServerStartingDone: Done \ (\ d + \. \ D + s \)!. *
+      LogDeleteRegex: \[[0-9]+:[0-9]+:[0-9]+ .+\]:\s+
+      LogServerStartingDone: Done \(\d+\.\d+s\)!.*
       LogServerStopped: Saving worlds
-      LogListCmd: There are. + Of a max. + Players online:. +
+      LogListCmd: There are.+of a max.+players online:.+
 ```
 (Server1)  
 Replace to the server ID.  

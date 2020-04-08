@@ -5,7 +5,7 @@
 2. [Edit config](#Edit-config)
 
 ## Install plugin
-1. Download the latest version of the plugin on the release page (https://github.com/nova-27/ServerManager/releases)).
+1. Download the latest version of the plugin on the release page (https://github.com/nova-27/ServerManager/releases).
 2. Put the downloaded `ServerManager.jar` into `plugins` of BungeCord. **(not a plugin folder such as Spigot!)**
 3. When you start BungeeCord, a new folder is created in `plugins` and `config.yml` is created in it.
 4. **I get an error** Stop BungeeCord.
@@ -67,21 +67,21 @@ Server:
       LogListCmd: There are. + Of a max. + Players online:. +
 ```
 ### Token
-Enter the Discord bot token.
+Enter the Discord bot token.  
 Please google about getting a token ...
 
 ### ChannelId
-Enter the ID of the Discord channel that links Minecraft and Chat.
+Enter the ID of the Discord channel that links Minecraft and Chat.  
 It's a good idea to set permissions so that everyone can use the channel.
 
 #### How to check channel ID
-Open `User Settings` and select` Theme` from the left menu.
-Enable `developer mode` in` detailed settings`.
-Close `User settings`.
-! [Developer mode] (image / developer_mode.png)
-Right-click on the channel for which you want to get the channel ID and select `Copy ID`.
-! [Copy channel ID] (image / copy_channelid.png)
-The ID is now copied to the clipboard.
+Open `User Settings` and select` Theme` from the left menu.  
+Enable `developer mode` in` detailed settings`.  
+Close `User settings`.  
+![Developer mode](image/developer_mode.png)  
+Right-click on the channel for which you want to get the channel ID and select `Copy ID`.  
+![Copy channel ID](image/copy_channelid.png)  
+The ID is now copied to the clipboard.  
 
 ### PlayingGame
 Set the characters to be displayed as `playing` in the bot.

@@ -6,9 +6,9 @@
 
 ## Install plugin
 1. Download the latest version of the plugin on the release page (https://github.com/nova-27/ServerManager/releases)).
-2. Put the downloaded `ServerManager.jar` into `plugins` of BungeCord. ** (not a plugin folder such as Spigot!) **
+2. Put the downloaded `ServerManager.jar` into `plugins` of BungeCord. **(not a plugin folder such as Spigot!)**
 3. When you start BungeeCord, a new folder is created in `plugins` and `config.yml` is created in it.
-4. ** I get an error ** Stop BungeeCord.
+4. **I get an error** Stop BungeeCord.
 
 ## Edit config
 1. Open the `config.yml` created earlier

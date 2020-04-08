@@ -175,4 +175,5 @@ Set whether to enable the console of the server from Discord.
 Use with true Do not use with false  
   
 (Console_ChannelId :)  
-** Only works when `Use_Remote_Console:` is true. false
+Enter the ID of the Discord channel to be used as the console.  
+**Only works when `Use_Remote_Console:` is true.**

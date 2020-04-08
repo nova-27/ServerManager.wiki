@@ -176,4 +176,11 @@ Use with true Do not use with false
   
 (Console_ChannelId :)  
 Enter the ID of the Discord channel to be used as the console.  
-**Only works when `Use_Remote_Console:` is true.**
+**Only works when `Use_Remote_Console:` is true.**  
+**Make sure the channel you set is only available to admins.**  
+  
+(advanced :)  
+Basically, all servers should be configured in the same way as the sample.  
+If you have trouble starting, stopping, or getting the number of people, you need to change these values.  
+If you encounter these problems and don't know how to change them, ask the developers.  
+The sample config is optimized for the spigot server.  

@@ -84,12 +84,12 @@ Right-click on the channel for which you want to get the channel ID and select `
 The ID is now copied to the clipboard.  
 
 ### PlayingGame
-Set the characters to be displayed as `playing` in the bot.
-Example: "server (playing)"
-! [Game being played] (image / playing_game.png)
+Set the characters to be displayed as `playing` in the bot.  
+Example: "server (playing)"  
+![Game being played](image/playing_game.png)
 
 ### Admin
-Set the ID of the user who can use the Admin command in Discord.
+Set the ID of the user who can use the Admin command in Discord.  
 Multiple people can be set.
 
 #### How to check user ID

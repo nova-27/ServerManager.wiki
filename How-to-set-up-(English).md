@@ -89,49 +89,49 @@ Example: "server (playing)"
 ![Game being played](image/playing_game.png)
 
 ### Admin
-Set the ID of the user who can use the Admin command in Discord.  
+Set the ID of the user who can use the Admin command in Discord.   
 Multiple people can be set.
 
 #### How to check user ID
-Right click on the user.
-Select `Copy ID`.
-The ID is now copied to the clipboard.
+Right click on the user.  
+Select `Copy ID`.  
+The ID is now copied to the clipboard.  
 
 ### ServerName
-Set the ** BungeeCord ** server name for display.
-! [Server name] (image / servername.png)
+Set the **BungeeCord** server name for display.  
+![Server name](image/servername.png)  
 When BungeeCord starts, it will be displayed like this image.
 
 ### FirstString
-Set the first character (alias) of DiscordBot command.
-If you set it as `/ manager.`, the help command will be` / manager.help`.
+Set the first character (alias) of DiscordBot command.  
+If you set it as `/manager.`, the help command will be `/manager.help`.
 
 ### To Discord
-Set the format for sending Minecraft chat messages to Discord.
-{0} is replaced by the source ** Spigot server name **.
-{1} is replaced by your Minecraft username.
-{2} is replaced by the message.
-! [To discord] (image / to_discord.png)
+Set the format for sending Minecraft chat messages to Discord.  
+{0} is replaced to the source **Spigot server name**.  
+{1} is replaced to your Minecraft username.  
+{2} is replaced to the message.  
+![To discord](image/to_discord.png)
 
 ### To Minecraft
-Set the format for sending Discord messages to Minecraft.
-{0} is replaced by your Discord username.
-{1} is replaced by the message.
+Set the format for sending Discord messages to Minecraft.  
+{0} is replaced to your Discord username.  
+{1} is replaced to the message.
 
 ### CloseTime
-Set the number of minutes after which there will be no players on the server, such as Spigot, before closing that server.
+Set the number of minutes after which there will be no players on the server, such as Spigot, before closing that server.  
 BungeeCord itself does not close automatically. Only for plugin-managed servers.
 
 ### Server_List
-Set the server ID in the `Server:` section.
-Multiple settings are possible.
-Servers that are in `Server:` but not in `Server_List:` are not recognized.
-Even if the server is connected to BungeeCord, there is no problem if you do not register everything, at least if the lobby is set up (it should be).
-** Lobby must be set **
-** The server at the top of `listeners.priorities` in` BungeeCord [root] / config.yml` is recognized as a lobby. **
+Set the server ID in the `Server:` section.  
+Multiple settings are possible.  
+Servers that are in `Server:` but not in `Server_List:` are not recognized.  
+Even if the server is connected to BungeeCord, there is no problem if you do not register everything, at least if the lobby is set up (it should be).  
+**Lobby must be set**  
+**The server at the top of `listeners.priorities` in `BungeeCord [root] / config.yml` is recognized as a lobby.**
 
 ### Server
-Make detailed settings for servers registered in `Server_List:`.
+Make detailed settings for servers registered in `Server_List:`.  
 `Server_List:` Multiple registrations are possible as well.
 
 #### How to write
@@ -150,29 +150,29 @@ Server:
       LogServerStopped: Saving worlds
       LogListCmd: There are. + Of a max. + Players online:. +
 ```
-(Server1)
-Replace with the server ID.
-** The server ID must be the same as the ID registered in `servers:` of bungeecord, and the same as `Server_List:` of this plugin config. **
-
-(Name :)
-Set the server name for display.
-It can be specified freely.
-
+(Server1)  
+Replace to the server ID.  
+**The server ID must be the same as the ID registered in `servers:` of bungeecord, and the same as `Server_List:` of this plugin config.**
+  
+(Name :)  
+Set the server name for display.  
+It can be specified freely.  
+  
 (Dir :)
-Set the root directory of the Spigot server (the folder where spigot.yml and server.properties are located).
-You can specify either a relative path or an absolute path.
-
-(File :)
-Specify the file name of the Spigot server itself (such as spigot.jar).
-Specify only the file name without specifying the path.
-
-(Args :)
-Specify the arguments when starting the body.
-Set `-Xmx 1G -Xms 1G` etc.
-
-(Use_Remote_Console :)
-Set whether to enable the console of the server from Discord.
-Use with true Do not use with false
-
-(Console_ChannelId :)
+Set the root directory of the Spigot server (the folder where spigot.yml and server.properties are located).  
+You can specify either a relative path or an absolute path.  
+  
+(File :)  
+Specify the file name of the Spigot server itself (such as spigot.jar).  
+Specify only the file name without specifying the path.  
+  
+(Args :)  
+Specify the arguments when starting the body.  
+Set `-Xmx 1G -Xms 1G` etc.  
+  
+(Use_Remote_Console :)  
+Set whether to enable the console of the server from Discord.  
+Use with true Do not use with false  
+  
+(Console_ChannelId :)  
 ** Only works when `Use_Remote_Console:` is true. false

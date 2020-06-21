@@ -15,7 +15,7 @@ This wiki explains how to set it up.
 7. Spigot starts in the same way, sees the folder being created, and then stops.  
 
 ## Edit config
-1. まず`Bungeecord/plugins/SMFBCore/config.yml`を開きます。
+1. Open `Bungeecord/plugins/SMFBCore/config.yml`.
 ```yaml
 # 省電力自動サーバー停止機能
 # Power saving automatic server stop function

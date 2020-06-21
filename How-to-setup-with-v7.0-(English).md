@@ -61,12 +61,12 @@ Set the server ID in the `Server:` section.
 Multiple settings are possible.  
 Servers that are in `Server:` but not in `Server_List:` are not recognized.  
 We recommend that you register all servers that are connected to BungeeCord (operation is not guaranteed if some servers are not registered).  
-**Lobby must be set**  
+**Lobby must be set.**  
 **The server at the top of `listeners.priorities` in `BungeeCord[root]/config.yml` is recognized as a lobby.**
 ### Server
 Make detailed settings for servers registered in `Server_List:`.  
 `Server_List:` Multiple registrations are possible as well.
-#### 書き方
+#### How to write
 ```yaml
 Server:
   Server1:
@@ -95,7 +95,7 @@ Specify only the file name without specifying the path.
 Specify the arguments when starting the body.  
 Set `-Xmx 1G -Xms 1G` etc.  
 
-2. 次に`spigot/plugins/SMFBBukkitBridge/config.yml`を開きます。
+2. Open `spigot/plugins/SMFBBukkitBridge/config.yml`.
 ```yaml
 # Socket settings
 Socket:
@@ -104,13 +104,13 @@ Socket:
 ```
 
 ### Socket.IP
-BungeeCordプロキシが動いているPCのIPを設定します。  
-今のところ別PC同士の通信を想定していないので、localhostにしてください。  
-通常はデフォルトのままでOKです。
+Set the IP of the PC running the BungeeCord proxy.  
+So far, we do not expect communication between different PCs, so set it to localhost.  
+Normally, the default is OK.
 
 ### Socket.Port
-Bungeecord側の`SocketPort`で設定したポートを入力します。  
-SocketPortの値を変更した場合は、この設定も変更してください。
+Enter the port set in `Socket Port` on the Bungeecord side.  
+If you change the value of `Socket Port`, change this setting as well.
 
 ## Server test
 Start BungeeCord and check if there are no errors on the console.  

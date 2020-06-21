@@ -1,7 +1,7 @@
 # How to set up
 This wiki explains how to set it up.
 
-1. ([Install Plugin](#Install Plugin))
+1. [Install Plugin](#Install Plugin)
 2. [Edit config](#Edit config)
 3. [Server test](#Server test)
 

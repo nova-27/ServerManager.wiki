@@ -1,11 +1,11 @@
-# セットアップの仕方
-このwikiではセットアップの仕方を解説します。
+# How to set up
+This wiki explains how to set it up.
 
-1. [プラグインのインストール](#プラグインのインストール)
-2. [configの編集](#configの編集)
-3. [サーバーのテスト](#サーバーのテスト)
+1. [Install Plugin](#Install Plugin)
+2. [Edit config](#Edit config)
+3. [Server test](#Server test)
 
-## プラグインのインストール
+## Install Plugin
 1. プラグインの最新バージョン（[こちら](https://github.com/nova-27/ServerManager/releases)）をダウンロードします。
 2. ダウンロードした`plugins.zip`を解凍します  
 3. 解凍した中身の`SMFBCore.jar`を**BungeeCord**の`plugins`に入れます。  
@@ -14,7 +14,7 @@
 6. **エラーが出ますが気にせず、** BungeeCordを停止します。  
 7. Spigotも同じように起動し、フォルダが作成されるのを確認した後、停止します。  
 
-## configの編集
+## Edit config
 1. まず`Bungeecord/plugins/SMFBCore/config.yml`を開きます。
 ```yaml
 # 省電力自動サーバー停止機能
@@ -113,6 +113,6 @@ BungeeCordプロキシが動いているPCのIPを設定します。
 Bungeecord側の`SocketPort`で設定したポートを入力します。  
 SocketPortの値を変更した場合は、この設定も変更してください。
 
-## サーバーのテスト
+## Server test
 BungeeCordを起動し、コンソールにエラーが出ないか確認してください。  
 発生していなければセットアップは完了です。

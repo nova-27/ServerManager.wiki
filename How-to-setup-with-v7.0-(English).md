@@ -114,5 +114,5 @@ Bungeecord側の`SocketPort`で設定したポートを入力します。
 SocketPortの値を変更した場合は、この設定も変更してください。
 
 ## Server test
-BungeeCordを起動し、コンソールにエラーが出ないか確認してください。  
+Start BungeeCord and check if there are no errors on the console.  
 発生していなければセットアップは完了です。

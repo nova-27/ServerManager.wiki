@@ -49,52 +49,51 @@ Server:
     Args: "-Xmx1024M -Xms512M"
 ```
 ### CloseTime
-Spigotなどのサーバーにいるプレイヤーが0人になって、何分後にそのサーバーを閉じるかを設定します。  
-BungeeCord自体は自動的に閉じません。
+Set the number of minutes after which there will be no players on the server, such as Spigot, before closing that server.  
+BungeeCord itself does not close automatically. Only for plugin-managed servers.
 ### SocketPort
-BungeeCordとSpigotの情報通信に使うポート番号を指定します。  
-通常はデフォルトのままでOKです。  
-既に30000ポートが使われている場合は、変更してください。  
-**そのポートを一般公開（ポート転送設定）しないでください！！**  
-内部通信向けに作られた簡易的なものとなっているので、悪用される場合があります。
+Specify the port number used for information communication between BungeeCord and Spigot.  
+Normally, the default is OK.  
+If the 30000 port is already in use, change it.  
+**Do not open the port to the public (port forwarding setting)!!**
 ### Server_List
-`Server:`セクションにあるサーバーIDを設定します。  
-複数設定可能です。  
-`Server:`にあっても`Server_List:`にないサーバーは認識されません。  
-BungeeCordと接続されているサーバーは、すべて登録しておくことをお勧めします（一部登録されていないときの動作は保証しません）
-**ロビーは必ず設定してください**  
-**`BungeeCord[ルート]/config.yml`の`listeners.priorities`の一番上にあるサーバーがロビーとして認識されます。**
+Set the server ID in the `Server:` section.  
+Multiple settings are possible.  
+Servers that are in `Server:` but not in `Server_List:` are not recognized.  
+We recommend that you register all servers that are connected to BungeeCord (operation is not guaranteed if some servers are not registered).  
+**Lobby must be set**  
+**The server at the top of `listeners.priorities` in `BungeeCord[root]/config.yml` is recognized as a lobby.**
 ### Server
-`Server_List:`に登録されているサーバーの詳細設定をします。  
-`Server_List:`同様に複数登録可能です。  
+Make detailed settings for servers registered in `Server_List:`.  
+`Server_List:` Multiple registrations are possible as well.
 #### 書き方
 ```yaml
 Server:
   Server1:
-    Name: [サーバーの名前(ServerName)]
-    Dir: [サーバー1のディレクトリ(Server root directory)]
-    File: [サーバー1の実行ファイル名(Server jar file name)]
-    Args: [引数(-jarは不要) (Arguments [Don't include -jar argument])]
+    Name: [ServerName]
+    Dir: [Server root directory]
+    File: [Server jar file name]
+    Args: [Arguments [Don't include -jar argument]]
 ```
 (Server1)  
-サーバーIDに置き換えます。  
-**サーバーIDは、bungeecordの`servers:`に登録されているID、このプラグインconfigの`Server_List:`すべて同じにしてください。**  
+Replace to the server ID.  
+**The server ID must be the same as the ID registered in `servers:` of bungeecord, and the same as `Server_List:` of this plugin config.**  
 
 (Name:)  
-表示用のサーバー名を設定します。  
-自由に指定可能です。
+Set the server name for display.  
+It can be specified freely.  
 
 (Dir:)  
-そのSpigotサーバーのルートディレクトリ（spigot.yml、server.propertiesなどがあるフォルダ）を設定します。  
-相対パスでも絶対パスでもどちらでも指定できます。
+Set the root directory of the Spigot server (the folder where spigot.yml, server.properties and so on are located).  
+You can specify either a relative path or an absolute path.  
 
 (File:)  
-そのSpigotサーバー本体のファイル名（spigot.jarなど）を指定します。  
-パスは指定せずファイル名だけ指定してください。
+Specify the file name of the Spigot server itself (such as spigot.jar).  
+Specify only the file name without specifying the path.  
 
 (Args:)  
-その本体を起動するときの引数を指定します。  
-`-Xmx1G -Xms1G`などを設定します。
+Specify the arguments when starting the body.  
+Set `-Xmx 1G -Xms 1G` etc.  
 
 2. 次に`spigot/plugins/SMFBBukkitBridge/config.yml`を開きます。
 ```yaml

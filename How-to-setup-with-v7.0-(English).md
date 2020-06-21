@@ -6,13 +6,13 @@ This wiki explains how to set it up.
 3. [Server test](#Server-test)
 
 ## Install Plugin
-1. プラグインの最新バージョン（[こちら](https://github.com/nova-27/ServerManager/releases)）をダウンロードします。
-2. ダウンロードした`plugins.zip`を解凍します  
-3. 解凍した中身の`SMFBCore.jar`を**BungeeCord**の`plugins`に入れます。  
-4. `SMFBBukkitBridge.jar`をすべての**Spigot**サーバーの`plugins`に入れます。  
-5. BungeeCordを起動すると、`plugins`に新しいフォルダが作成されて、その中に`config.yml`及び`messages.yml`が生成されます。   
-6. **エラーが出ますが気にせず、** BungeeCordを停止します。  
-7. Spigotも同じように起動し、フォルダが作成されるのを確認した後、停止します。  
+1. Download the latest version of the plugin ([here](https://github.com/nova-27/ServerManager/releases)).  
+2. Unzip the downloaded `plugins.zip`.  
+3. Put the extracted `SMFBCore.jar` in the `plugins` of **BungeeCord**.  
+4. Put `SMFBBukkitBridge.jar` in the `plugins` of all **Spigot** servers.  
+5. When you start BungeeCord, a new folder is created in `plugins` and `config.yml` and `messages.yml` are created in it.   
+6. **Don't worry if you get an error,** stop BungeeCord.   
+7. Spigot starts in the same way, sees the folder being created, and then stops.  
 
 ## Edit config
 1. まず`Bungeecord/plugins/SMFBCore/config.yml`を開きます。
@@ -115,4 +115,4 @@ SocketPortの値を変更した場合は、この設定も変更してくださ�
 
 ## Server test
 Start BungeeCord and check if there are no errors on the console.  
-発生していなければセットアップは完了です。
+Setup is complete.
